@@ -4,6 +4,7 @@ import { useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BookingDrawer from "@/components/BookingDrawer";
+import LillianLink from "@/components/LillianLink";
 import { AnimatedText } from "@/components/ui/animated-underline-text-one";
 
 export default function Contact() {
@@ -43,6 +44,14 @@ export default function Contact() {
               <p className="text-accent/70 text-base md:text-lg leading-relaxed mb-10">
                 Have questions about insurance, scheduling, or dental anxiety? Contact us directly or use our custom booking form to schedule a visit in seconds.
               </p>
+
+              <div className="bg-white border border-border-subtle rounded-brand hover:border-primary/20 p-6 sm:p-8 shadow-md hover:shadow-xl transition-all duration-300 mb-10">
+                <h2 className="font-heading text-xl text-accent mb-2">Chat with Lillian</h2>
+                <p className="text-accent/70 text-sm leading-relaxed mb-4">
+                  Our AI receptionist answers questions and books your visit, any time.
+                </p>
+                <LillianLink />
+              </div>
 
               <div className="space-y-6">
                 <div>
