@@ -75,7 +75,7 @@ const teamMembers = [
   },
   { 
     name: "Comfort Dede", 
-    role: "Client Relation Specialist (Intern)", 
+    role: "Client relation specialist/ Marketer", 
     trait: "📋 Detail Oriented", 
     image: "/staff/staff-9.webp",
     description: "Eager, bright, and an absolute sponge for knowledge. Comfort brings a fresh, contagious enthusiasm to the team and is on a mission to try every lunch spot near the clinic.",
